@@ -1,3 +1,5 @@
+<a href="https://awwwesome.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg"><img src="logo-light.svg" alt="awwwesome" height="40"></picture></a>
+
 # Awesome Pages
 
 Awesome lists deserve better than a long README. We turn them into websites that people can search, filter and share.
