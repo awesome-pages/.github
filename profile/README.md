@@ -8,7 +8,7 @@ Awesome lists deserve better than a long README. We turn them into websites that
 
 | Project | What it does |
 | --- | --- |
-| [awwwesome](https://github.com/awesome-pages/awwwesome) | Turns a list into a website, with 13 themes and a GitHub Action that keeps it up to date |
+| [awwwesome](https://github.com/awesome-pages/awwwesome) | Turns a list into a website, with 16 themes and a GitHub Action that keeps it up to date |
 | [parser](https://github.com/awesome-pages/parser) | Reads the Markdown of a list and returns structured data |
 | [awesome-list-tools](https://github.com/awesome-pages/awesome-list-tools) | Tools for people who maintain lists, and a live example of awwwesome |
 
